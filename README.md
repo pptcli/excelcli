@@ -145,8 +145,8 @@ Details: [officecli/officecli → Claude Marketplace Install](https://github.com
 excelcli is one of the document generators in the OfficeCLI toolkit. Sibling tools share the same install and the same prompt-driven workflow:
 
 - 🎞 PowerPoint — **pptcli** · `officecli new pptx` · [pptcli/pptcli](https://github.com/pptcli/pptcli)
-- 📊 Excel — **excelcli** · `officecli new xlsx` · [pptcli/excelcli](https://github.com/pptcli/excelcli)
-- 📝 Word — **wordcli** · `officecli new docx` · [pptcli/wordcli](https://github.com/pptcli/wordcli)
+- 📊 Excel — **excelcli** · `officecli new xlsx` · [excelcli/excelcli](https://github.com/excelcli/excelcli)
+- 📝 Word — **wordcli** · `officecli new docx` · [wordcli/wordcli](https://github.com/wordcli/wordcli)
 
 ---
 
